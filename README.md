@@ -1,1 +1,1 @@
-# NestEase-PG-Accomodation-Web-Application
+# NestEase-PG-Accommodation-Web-Application
